@@ -49,7 +49,11 @@ git remote set-url origin git@github.com:xtalx/qmk_firmware.git
 
 ## Flash it
 
-1. Open QMK Toolbox and choose the `.bin` file.
+1. Open QMK Toolbox, click **Open** and choose the `.bin` file. In the file picker, press Cmd+Shift+G to paste a path:
+   - **After a build:** `planck_rev6_xtalx.bin` in the repo root, e.g. `~/Repos/qmk_firmware/planck_rev6_xtalx.bin`
+   - **Saved copy (no build needed):** `keyboards/planck/keymaps/xtalx/planck_rev6_xtalx.bin`
+
+   Make sure the name says `xtalx`. A file called `planck_rev6_default.bin` is the stock layout. Ignore the MCU dropdown, which is for a different type of chip.
 2. Put the keyboard in bootloader mode: hold Lower + Raise and press the top-left key (Tab), or press the reset button on the bottom of the board.
 3. When Toolbox shows an STM32 DFU device, click **Flash**.
 
